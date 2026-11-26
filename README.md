@@ -1,1 +1,2 @@
-hello odin!! first timee
+hello odin!!
+i am learning git
